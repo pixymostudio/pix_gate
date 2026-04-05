@@ -1,0 +1,34 @@
+{
+  "doctype": "DocType",
+  "name": "Gate Entry Log",
+  "module": "Pix Gate",
+  "custom": 0,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "barcode",
+      "label": "Barcode",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "gate",
+      "label": "Gate",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "entry_time",
+      "label": "Entry Time",
+      "fieldtype": "Datetime"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

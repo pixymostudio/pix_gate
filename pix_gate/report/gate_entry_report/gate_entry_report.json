@@ -1,0 +1,10 @@
+{
+  "report_name": "Gate Entry Report",
+  "doctype": "Gate Entry Log",
+  "report_type": "Script Report",
+  "module": "Pix Gate",
+  "filters": [
+    {"fieldname": "from_date", "fieldtype": "Date"},
+    {"fieldname": "to_date", "fieldtype": "Date"}
+  ]
+}

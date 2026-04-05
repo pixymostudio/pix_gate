@@ -1,0 +1,12 @@
+[project]
+name = "pix_gate"
+version = "0.0.1"
+description = "Pix Gate ERPNext App"
+authors = [
+    {name = "You", email = "you@gmail.com"}
+]
+dependencies = []
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"

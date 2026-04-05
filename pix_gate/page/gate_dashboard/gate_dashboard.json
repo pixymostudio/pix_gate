@@ -1,0 +1,9 @@
+{
+  "doctype": "Page",
+  "name": "gate-dashboard",
+  "title": "Gate Dashboard",
+  "module": "Pix Gate",
+  "icon": "octicon octicon-dashboard",
+  "type": "page",
+  "standard": "Yes"
+}

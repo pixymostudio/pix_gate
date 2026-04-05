@@ -1,0 +1,71 @@
+{
+  "doctype": "DocType",
+  "name": "Pix Gate Settings",
+  "module": "Pix Gate",
+  "issingle": 1,
+  "fields": [
+
+    {
+      "fieldname": "prefix",
+      "label": "Barcode Prefix",
+      "fieldtype": "Data",
+      "default": "WWWP"
+    },
+
+    {
+      "fieldname": "gate_1",
+      "label": "Gate 1",
+      "fieldtype": "Data",
+      "default": "Gate 1"
+    },
+    {
+      "fieldname": "gate_2",
+      "label": "Gate 2",
+      "fieldtype": "Data",
+      "default": "Gate 2"
+    },
+    {
+      "fieldname": "gate_3",
+      "label": "Gate 3",
+      "fieldtype": "Data",
+      "default": "Gate 3"
+    },
+    {
+      "fieldname": "gate_4",
+      "label": "Gate 4",
+      "fieldtype": "Data",
+      "default": "Gate 4"
+    },
+    {
+      "fieldname": "gate_5",
+      "label": "Gate 5",
+      "fieldtype": "Data",
+      "default": "Gate 5"
+    },
+    {
+      "fieldname": "gate_6",
+      "label": "Gate 6",
+      "fieldtype": "Data",
+      "default": "Gate 6"
+    },
+    {
+      "fieldname": "gate_7",
+      "label": "Gate 7",
+      "fieldtype": "Data",
+      "default": "Gate 7"
+    },
+    {
+      "fieldname": "gate_8",
+      "label": "Gate 8",
+      "fieldtype": "Data",
+      "default": "Gate 8"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1
+    }
+  ]
+}
